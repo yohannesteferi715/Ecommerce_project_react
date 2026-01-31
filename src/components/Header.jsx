@@ -1,17 +1,17 @@
 import '../pages/Header.css'
-import { Link } from 'react-router';
+import { Link, NavLink } from 'react-router';
 
 export function Header(){
     return(
         <>
          <div className="header">
       <div className="left-section">
-        <Link to="/" className="header-link">
+        <NavLink to="/" className="header-link">
           <img className="logo"
             src="images/logo-white.png" />
           <img className="mobile-logo"
             src="images/mobile-logo-white.png" />
-        </Link>
+        </NavLink>
       </div>
 
       <div className="middle-section">

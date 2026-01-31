@@ -4,6 +4,7 @@ import { Link } from "react-router";
 export function CheckHeader() {
     return (
         <>
+       
             <div className="checkout-header">
                 <div className="header-content">
                     <div className="checkout-header-left-section">

@@ -4,10 +4,10 @@ import './OrdersPage.css'
 export function OrdersPage() {
     return (
         <>
-            <Header/>
+          <link rel="icon" type="image/svg+xml" href="/images/orders-favicon.png" />
         <title>Orders</title>
           
-
+              <Header/>
             <div className="orders-page">
                 <div className="page-title">Your Orders</div>
 
